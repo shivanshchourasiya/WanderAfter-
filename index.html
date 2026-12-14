@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>WANDER — Find your next great escape</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@500&text=%E4%BA%AC%E9%83%BD%E8%8C%B6&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+  <div class="pre" id="pre" aria-hidden="true">
+    <div class="pw" id="pw"></div>
+    <div class="pb"><i id="pbar"></i></div>
+    <div class="pn" id="pnum">0</div>
+  </div>
+  <div class="pg" id="pg"></div>
+  <div class="cur" id="cur"></div>
+
+  <nav id="nav">
+    <a class="logo" href="#top">WANDER</a>
+    <ul>
+      <li><a href="#featured">Featured</a></li>
+      <li><a href="#destinations">Destinations</a></li>
+      <li><a href="#experiences">Experiences</a></li>
+      <li><a href="#trending">Trending</a></li>
+      <li><a href="#plan">Plan</a></li>
+      <li><a href="#journal">Journal</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="btn ghost nav-action-btn" id="sv" type="button">Saved <b id="svn">0</b></button>
+      <a class="btn ghost nav-action-btn" href="#newsletter">Subscribe</a>
+    </div>
+  </nav>
+
+  <header class="hero" id="top">
+    <div class="bg sc" data-s="amalfi"></div>
+    <div class="meta"><b id="cnt">01 / 04</b><span>Amalfi Coast, Italy</span></div>
+    <div class="wrap in">
+      <div class="eyebrow" id="eb">The world is waiting</div>
+      <h1 id="h1">
+        <span class="mask"><span>Find your next</span></span>
+        <span class="mask"><span><em>great escape.</em></span></span>
+      </h1>
+      <p class="sub" id="hs">Discover extraordinary places, hidden gems, and experiences that make every journey unforgettable.</p>
+      <div class="ctas" id="hc">
+        <a class="btn solid mag" href="#destinations">Explore Destinations</a>
+        <a class="btn ghost mag" href="#experiences">Discover Experiences</a>
+      </div>
+      <div class="search" id="sr">
+        <label>Where to?
+          <input id="heroPlace" list="heroPlaces" placeholder="Amalfi, Kyoto, Bali…" aria-label="Where to?">
+          <datalist id="heroPlaces">
+            <option value="Bali">
+            <option value="Amalfi Coast">
+            <option value="Kyoto">
+            <option value="Swiss Alps">
+            <option value="Cappadocia">
+            <option value="Santorini">
+            <option value="Lofoten">
+            <option value="Dolomites">
+            <option value="Merzouga">
+            <option value="Raja Ampat">
+            <option value="Patagonia">
+          </datalist>
+        </label>
+        <label>When?
+          <input type="month" aria-label="When?">
+        </label>
+        <label>Travel style
+          <select aria-label="Travel style">
+            <option>Slow travel</option>
+            <option>Adventure</option>
+            <option>Culture</option>
+            <option>Beach</option>
+            <option>Culinary</option>
+          </select>
+        </label>
+        <button class="btn" type="button">Explore</button>
+      </div>
+    </div>
+    <div class="scroll" aria-hidden="true"></div>
+  </header>
+
+  <section class="feat" id="featured" aria-labelledby="f-h">
+    <div class="wrap">
+      <div class="f-top">
+        <div>
+          <div class="f-pres">Wander Presents</div>
+          <h2 id="f-h"><span>The destination</span><span>we can’t stop</span><span>thinking about</span></h2>
+        </div>
+        <p class="f-issue">One place, chosen by our editors, for the traveller who would rather see one thing slowly than ten things quickly.</p>
+      </div>
+
+      <div class="f-stage">
+        <figure class="f-main" id="fMain">
+          <img src="https://images.unsplash.com/photo-1653997412308-308d945f687b?auto=format&fit=crop&w=2200&q=82" alt="Kinkaku-ji, the Golden Pavilion, reflected in its pond and framed by pine and maple" loading="lazy" decoding="async">
+          <div class="f-seal" aria-hidden="true"><span class="jp"><span>京</span><span>都</span></span></div>
+          <figcaption class="f-cap">Kinkaku-ji, the Golden Pavilion, in the quiet before the gates open.</figcaption>
+          <div class="f-title">
+            <h3><span class="mk"><span id="fTitle">Kyoto</span></span></h3>
+            <div class="f-where"><span>Japan</span><span><b>Kansai region</b> · Kyoto Prefecture</span></div>
+          </div>
+        </figure>
+
+        <div class="f-side">
+          <p class="f-tag" id="fTag">Gold on water. Red on stone. Green that hums.</p>
+          <p>Kyoto kept its temples when other cities traded theirs for towers. It rewards the traveller who gets up early and punishes the one with a checklist. At six in the morning you’ll find monks raking gravel into lines no one will walk on, mist lifting off a pond, and a pavilion of gold leaf that was burned down in 1950 and rebuilt five years later.</p>
+          <p>By afternoon the city exhales into side streets of dark timber townhouses, tofu makers, and tea rooms the size of a wardrobe. Stay in the north and east, take the bus instead of a taxi, and let one temple a day be enough.</p>
+          <div class="ctas">
+            <a class="btn solid mag" href="#plan">Plan a Kyoto trip</a>
+            <a class="btn ghost mag" href="#destinations">More destinations</a>
+          </div>
+        </div>
+      </div>
+
+      <dl class="f-facts">
+        <div>
+          <dt>Best time</dt>
+          <dd>Mid-Nov to early Dec<small>Maples at their reddest. Late March to early April brings cherry blossom, and the crowds with it.</small></dd>
+        </div>
+        <div>
+          <dt>Suggested stay</dt>
+          <dd>5 to 6 nights<small>Enough to do one early start per day and still have slow afternoons.</small></dd>
+        </div>
+        <div>
+          <dt>Travel style</dt>
+          <dd>Slow and contemplative<small>Best for culture seekers, photographers, and anyone who likes gardens more than museums.</small></dd>
+        </div>
+        <div>
+          <dt>Getting there</dt>
+          <dd>Fly into Kansai (KIX)<small>The Haruka express reaches Kyoto Station in about 75 minutes.</small></dd>
+        </div>
+      </dl>
+
+      <div class="f-trip">
+        <article>
+          <figure>
+            <img src="https://images.unsplash.com/photo-1592963871802-3de984041fd6?auto=format&fit=crop&w=1200&q=80" alt="A tunnel of vermilion torii gates on the path up Mount Inari at Fushimi Inari Taisha" loading="lazy" decoding="async">
+            <figcaption>Fushimi Inari Taisha</figcaption>
+          </figure>
+          <h4>Climb the torii before the tour buses</h4>
+          <p>The shrine never closes. Start at six and the gates thin out past the first junction. Plan roughly two hours up Mount Inari and back. Read the back of any gate to find the name of the business that paid for it.</p>
+        </article>
+        <article>
+          <figure>
+            <img src="https://images.unsplash.com/photo-1625904835711-fa25795530e8?auto=format&fit=crop&w=1200&q=80" alt="Tall green bamboo stalks of the Sagano bamboo grove in Arashiyama, Kyoto" loading="lazy" decoding="async">
+            <figcaption>Sagano bamboo grove</figcaption>
+          </figure>
+          <h4>Stand in the bamboo at first light</h4>
+          <p>Arrive in Arashiyama before seven, when the grove is mostly wind and green light. Then walk into the garden at Tenryū-ji next door, where a pond landscape laid out in the fourteenth century is still doing its job.</p>
+        </article>
+        <article>
+          <div class="f-tea">
+            <span class="jp" aria-hidden="true">茶</span>
+            <ul>
+              <li><b>Good to know</b></li>
+              <li>Most temples close by 5 pm, so go early and eat late.</li>
+              <li>Carry cash. Many tea rooms and small restaurants don’t take cards.</li>
+              <li>An ICOCA card covers buses and trains across the city.</li>
+            </ul>
+          </div>
+          <h4>Learn to take tea, properly</h4>
+          <p>Book a morning lesson in a Higashiyama townhouse. You whisk, you drink, you learn why the bowl is turned twice before the first sip. Afterwards, walk down through Ninenzaka while the lanes are still quiet.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="pad" id="destinations">
+    <div class="wrap">
+      <div class="head">
+        <h2 class="rv">
+          <span class="mask"><span>Places that</span></span>
+          <span class="mask"><span><em>stay with you.</em></span></span>
+        </h2>
+        <p class="rv">From breathtaking landscapes to vibrant cities, discover destinations worth travelling for.</p>
+      </div>
+      <div class="grid">
+        <a class="tile t1 rad2" href="#">
+          <div class="sc" data-s="bali" data-p></div>
+          <div class="cap">
+            <div>
+              <div class="eyebrow">Indonesia</div>
+              <h3>Bali</h3>
+              <p>Rice terraces at dawn, temple incense, and a pace that finally slows down.</p>
+            </div>
+            <svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M7 17 17 7M8 7h9v9"/></svg>
+          </div>
+        </a>
+        <a class="tile t2 rad" href="#">
+          <div class="sc" data-s="amalfi" data-p></div>
+          <div class="cap">
+            <div>
+              <div class="eyebrow">Italy</div>
+              <h3>Amalfi Coast</h3>
+              <p>Lemon groves tumbling into a impossibly blue sea.</p>
+            </div>
+            <svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M7 17 17 7M8 7h9v9"/></svg>
+          </div>
+        </a>
+        <a class="tile t3" href="#">
+          <div class="sc" data-s="kyoto" data-p></div>
+          <div class="cap">
+            <div>
+              <div class="eyebrow">Japan</div>
+              <h3>Kyoto</h3>
+              <p>Lantern-lit lanes and moss-soft temple gardens.</p>
+            </div>
+            <svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M7 17 17 7M8 7h9v9"/></svg>
+          </div>
+        </a>
+        <a class="tile t4 rad" href="#">
+          <div class="sc" data-s="alps" data-p></div>
+          <div class="cap">
+            <div>
+              <div class="eyebrow">Switzerland</div>
+              <h3>Swiss Alps</h3>
+              <p>Glacial light, alpine silence, trains that climb to the sky.</p>
+            </div>
+            <svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M7 17 17 7M8 7h9v9"/></svg>
+          </div>
+        </a>
+        <a class="tile t5" href="#">
+          <div class="sc" data-s="cappa" data-p></div>
+          <div class="cap">
+            <div>
+              <div class="eyebrow">Turkey</div>
+              <h3>Cappadocia</h3>
+              <p>Fairy chimneys and a sky full of balloons at sunrise.</p>
+            </div>
+            <svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M7 17 17 7M8 7h9v9"/></svg>
+          </div>
+        </a>
+        <a class="tile t6 rad2" href="#" style="border-radius:4px 200px 4px 4px">
+          <div class="sc" data-s="santo" data-p></div>
+          <div class="cap">
+            <div>
+              <div class="eyebrow">Greece</div>
+              <h3>Santorini</h3>
+              <p>Whitewashed cliffs, caldera sunsets, and long Aegean dinners.</p>
+            </div>
+            <svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M7 17 17 7M8 7h9v9"/></svg>
+          </div>
+        </a>
+      </div>
+      <div class="center">
+        <a class="btn mag" href="#">Explore All Destinations <svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="pad exp" id="experiences">
+    <div class="wrap">
+      <div class="head" style="margin-bottom:0">
+        <h2 class="rv">
+          <span class="mask"><span>Travel your</span></span>
+          <span class="mask"><span><em>own way.</em></span></span>
+        </h2>
+        <p class="rv">Every traveller has a different idea of the perfect escape.</p>
+      </div>
+      <div class="xl">
+        <div id="xl">
+          <div class="xi on" data-s="alps"><i>01</i><div><h3>Adventure &amp; Outdoors</h3><p>Mountain trekking · Desert adventures · Wildlife safaris</p></div></div>
+          <div class="xi" data-s="kyoto"><i>02</i><div><h3>Culture &amp; Heritage</h3><p>Ancient cities · Local traditions · Historic architecture</p></div></div>
+          <div class="xi" data-s="bali"><i>03</i><div><h3>Beach &amp; Island Escapes</h3><p>Tropical beaches · Island hopping · Coastal retreats</p></div></div>
+          <div class="xi" data-s="cappa"><i>04</i><div><h3>Food &amp; Culinary Journeys</h3><p>Street food · Cooking classes · Fine dining</p></div></div>
+          <div class="xi" data-s="forest"><i>05</i><div><h3>Nature &amp; Slow Travel</h3><p>Forest retreats · Scenic train journeys · Mountain hideaways</p></div></div>
+        </div>
+        <div class="xv" id="xv"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="story" id="story">
+    <div class="bg sc" data-s="santo"></div>
+    <div class="wrap">
+      <div class="eyebrow">The journey</div>
+      <h2 id="sh">
+        <span class="mask"><span>Some journeys change</span></span>
+        <span class="mask"><span>the way you see</span></span>
+        <span class="mask"><span><em>the world.</em></span></span>
+      </h2>
+      <p id="sp">Go beyond the ordinary. Find the moments, people, and places that make travelling meaningful.</p>
+      <a class="btn solid mag" href="#trending" id="sb">Find Your Journey</a>
+    </div>
+  </section>
+
+  <div class="mq" aria-hidden="true">
+    <div id="mq">
+      <span>Wander slowly</span><i></i>
+      <span>Travel curiously</span><i></i>
+      <span>Stay a little longer</span><i></i>
+      <span>Go somewhere new</span><i></i>
+    </div>
+  </div>
+
+  <section class="pad tr" id="trending">
+    <div class="wrap">
+      <div class="head">
+        <h2 class="rv">
+          <span class="mask"><span>Where everyone's</span></span>
+          <span class="mask"><span><em>dreaming of going.</em></span></span>
+        </h2>
+        <div class="nav2">
+          <button id="pv" aria-label="Previous"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M19 12H5m6-6-6 6 6 6"/></svg></button>
+          <button id="nx" aria-label="Next"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button>
+        </div>
+      </div>
+    </div>
+    <div class="rail" id="rail">
+      <article class="card">
+        <div class="im"><div class="sc" data-s="lofoten"></div></div>
+        <h3>Lofoten</h3>
+        <p>Norway — red cabins beneath the midnight sun.</p>
+        <dl><div><dt>Best time</dt><dd>Jun – Aug</dd></div><div><dt>Duration</dt><dd>7 days</dd></div></dl>
+      </article>
+      <article class="card">
+        <div class="im"><div class="sc" data-s="dolo"></div></div>
+        <h3>Dolomites</h3>
+        <p>Italy — jagged peaks and quiet alpine huts.</p>
+        <dl><div><dt>Best time</dt><dd>Sep</dd></div><div><dt>Duration</dt><dd>5 days</dd></div></dl>
+      </article>
+      <article class="card">
+        <div class="im"><div class="sc" data-s="sahara"></div></div>
+        <h3>Merzouga</h3>
+        <p>Morocco — dunes that glow like embers at dusk.</p>
+        <dl><div><dt>Best time</dt><dd>Oct – Apr</dd></div><div><dt>Duration</dt><dd>4 days</dd></div></dl>
+      </article>
+      <article class="card">
+        <div class="im"><div class="sc" data-s="raja"></div></div>
+        <h3>Raja Ampat</h3>
+        <p>Indonesia — turquoise lagoons and limestone islets.</p>
+        <dl><div><dt>Best time</dt><dd>Oct – Apr</dd></div><div><dt>Duration</dt><dd>9 days</dd></div></dl>
+      </article>
+      <article class="card">
+        <div class="im"><div class="sc" data-s="patagonia"></div></div>
+        <h3>Patagonia</h3>
+        <p>Chile — wind-carved granite and endless sky.</p>
+        <dl><div><dt>Best time</dt><dd>Nov – Mar</dd></div><div><dt>Duration</dt><dd>10 days</dd></div></dl>
+      </article>
+    </div>
+  </section>
+
+  <section class="pad" id="journal">
+    <div class="wrap">
+      <div class="head">
+        <h2 class="rv">
+          <span class="mask"><span>Stories to spark</span></span>
+          <span class="mask"><span><em>your wanderlust.</em></span></span>
+        </h2>
+      </div>
+      <div class="jg">
+        <a class="art big rv" href="#">
+          <div class="im"><div class="sc" data-s="amalfi"></div></div>
+          <div class="m"><span>Slow Travel</span><span>9 min read</span></div>
+          <h3>A Slow Travel Guide to the Italian Coast</h3>
+        </a>
+        <a class="art rv" href="#">
+          <div class="im"><div class="sc" data-s="lofoten"></div></div>
+          <div class="m"><span>Discover</span><span>6 min read</span></div>
+          <h3>10 Hidden Places You Need to Discover</h3>
+        </a>
+        <a class="art rv" href="#">
+          <div class="im"><div class="sc" data-s="sunset"></div></div>
+          <div class="m"><span>Inspiration</span><span>7 min read</span></div>
+          <h3>Chasing Sunsets: The World's Most Beautiful Escapes</h3>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="pad" id="plan">
+    <div class="wrap">
+      <div class="head">
+        <h2 class="rv">
+          <span class="mask"><span>Plan the</span></span>
+          <span class="mask"><span><em>perfect trip.</em></span></span>
+        </h2>
+        <p class="rv">Tell us how you like to travel and when. We will match you with places worth the journey.</p>
+      </div>
+      <div class="ctl">
+        <input id="fq" placeholder="Search a place or country" aria-label="Search">
+        <select id="fm" aria-label="Month"></select>
+        <select id="fr" aria-label="Region"></select>
+      </div>
+      <div class="chips" id="chips">
+        <button class="on" data-k="all">All</button>
+        <button data-k="adventure">Adventure</button>
+        <button data-k="culture">Culture</button>
+        <button data-k="beach">Beach</button>
+        <button data-k="culinary">Culinary</button>
+        <button data-k="slow">Slow travel</button>
+      </div>
+      <div class="fres" id="fres"></div>
+      <p id="fcount" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <section class="pad" id="saved-trips">
+    <div class="wrap">
+      <div class="head">
+        <h2>
+          <span class="mask"><span>Your saved</span></span>
+          <span class="mask"><span><em>journeys.</em></span></span>
+        </h2>
+        <p>Keep the places you love in one place. Add destinations with the heart buttons or save an estimate from the trip planner.</p>
+      </div>
+      <div class="saved-grid" id="saved-list" aria-live="polite">
+        <div class="saved-empty">You haven’t saved any trips yet. Tap a heart on a destination to add one here.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="stats">
+    <div class="wrap sg">
+      <div><b data-n="120">0</b><span>Countries explored</span></div>
+      <div><b data-n="2400">0</b><span>Hidden places</span></div>
+      <div><b data-n="48000">0</b><span>Happy travellers</span></div>
+      <div><b data-n="15">0</b><span>Years of stories</span></div>
+    </div>
+  </section>
+
+  <section class="pad tr" id="budget">
+    <div class="wrap">
+      <div class="head">
+        <h2 class="rv">
+          <span class="mask"><span>Know before</span></span>
+          <span class="mask"><span><em>you go.</em></span></span>
+        </h2>
+        <p class="rv">A quick estimate for flights, stays, food and experiences. Adjust anything and watch it update.</p>
+      </div>
+      <div class="est">
+        <div class="ec">
+          <label>Destination<select id="ed"></select></label>
+          <label>Days <b id="edv">7</b><input type="range" id="edy" min="3" max="21" value="7"></label>
+          <label>Travellers <b id="etv">2</b><input type="range" id="et" min="1" max="8" value="2"></label>
+          <label>Comfort
+            <div class="chips" id="ec2" style="margin:.8rem 0 0">
+              <button data-v="0.7">Essential</button>
+              <button class="on" data-v="1">Comfortable</button>
+              <button data-v="2.2">Luxury</button>
+            </div>
+          </label>
+        </div>
+        <div class="eo">
+          <div class="eyebrow">Estimated total · indicative USD</div>
+          <div class="tot" id="tot">$0</div>
+          <ul id="brk"></ul>
+          <button class="btn solid" id="bk" type="button">Save this trip</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pad exp" id="voices">
+    <div class="wrap">
+      <div class="eyebrow">Traveller voices</div>
+      <div class="qb" id="qb"></div>
+      <div class="dots" id="dots"></div>
+    </div>
+  </section>
+
+  <section class="pad" id="faq">
+    <div class="wrap fqw">
+      <h2 class="rv">
+        <span class="mask"><span>Good</span></span>
+        <span class="mask"><span><em>questions.</em></span></span>
+      </h2>
+      <div id="fl">
+        <div class="fi">
+          <button class="q" type="button">When is the best time to book? <span>+</span></button>
+          <div class="a"><p>For popular coastlines and alpine escapes, three to five months ahead gives the best choice. Shoulder seasons are often cheaper and calmer.</p></div>
+        </div>
+        <div class="fi">
+          <button class="q" type="button">Are the estimates exact? <span>+</span></button>
+          <div class="a"><p>They are friendly ballparks built from typical daily costs, not live prices. Use them to compare places and plan a rough budget.</p></div>
+        </div>
+        <div class="fi">
+          <button class="q" type="button">Can I save places for later? <span>+</span></button>
+          <div class="a"><p>Tap the heart on any destination or save a trip estimate. Your saved trips appear in the Saved section, where you can remove them anytime.</p></div>
+        </div>
+        <div class="fi">
+          <button class="q" type="button">What is slow travel? <span>+</span></button>
+          <div class="a"><p>Fewer stops, longer stays. You trade a packed checklist for local meals, quiet mornings and time to notice things.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="toast" id="toast" role="status"></div>
+
+  <section class="pad nl" id="newsletter">
+    <div class="wrap">
+      <div class="eyebrow">The Wander letter</div>
+      <h2>A little inspiration for your <em>next adventure.</em></h2>
+      <p>Get beautiful destinations, travel stories, and unforgettable experiences delivered to your inbox.</p>
+      <div class="nf">
+        <input id="em" type="email" placeholder="Your email address" aria-label="Email address">
+        <button id="go" type="button">Get Inspired →</button>
+      </div>
+      <div class="ok" id="ok" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <div class="fg">
+        <div>
+          <span class="logo">WANDER</span>
+          <p style="max-width:300px;opacity:.7;font-size:.92rem">A travel magazine for people who believe the best part of life happens somewhere new.</p>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="#top">Home</a></li>
+            <li><a href="#story">Our Story</a></li>
+            <li><a href="#trending">Trending</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Destinations</h4>
+          <ul>
+            <li><a href="#destinations">Bali</a></li>
+            <li><a href="#destinations">Amalfi Coast</a></li>
+            <li><a href="#destinations">Kyoto</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Experiences</h4>
+          <ul>
+            <li><a href="#experiences">Adventure</a></li>
+            <li><a href="#experiences">Culture</a></li>
+            <li><a href="#experiences">Slow Travel</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Journal</h4>
+          <ul>
+            <li><a href="#journal">Latest Stories</a></li>
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">Pinterest</a></li>
+            <li><a href="#newsletter">Newsletter</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="fb">
+        <span>© 2026 Wander Travel Co. All rights reserved.</span>
+        <span>Made for the curious.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="./js/main.js"></script>
+</body>
+</html>
