@@ -1,23 +1,54 @@
 # WANDER — Find your next great escape
 
-An editorial travel magazine and interactive trip-planning web application built with HTML, CSS, JavaScript, and GSAP (ScrollTrigger).
+## 🌍 About the Project
 
-## Features
+Our platform is designed to make travel planning easier, smarter, and more convenient. It helps travelers explore popular destinations across different countries and cities, discover famous tourist attractions, and plan their trips according to their preferences and budget.
 
-- **Preloader & Scroll Progress**: Animated `WANDER` preloader curtain, top scroll-progress bar, and custom blend-mode cursor on pointer devices.
-- **Hero Showcase & Quick Search**: Full-viewport hero with rotating destination photography (`Amalfi Coast`, `Bali`, `Swiss Alps`, `Kyoto`), drifting dust particles, mouse parallax, and a quick-search bar that filters the destination finder.
-- **Featured Destination (`Kyoto`)**: Editorial spotlight with lacquer seal (`京都`), parallax cover photography, key travel facts, and curated Kyoto highlights.
-- **Destination Grid**: Asymmetric editorial destination showcase (`Bali`, `Amalfi Coast`, `Kyoto`, `Swiss Alps`, `Cappadocia`, `Santorini`) with 3D hover tilt and direct click-to-filter integration.
-- **Interactive Experiences Viewer**: Five travel categories (`Adventure & Outdoors`, `Culture & Heritage`, `Beach & Island Escapes`, `Food & Culinary Journeys`, `Nature & Slow Travel`) with a sticky cross-fading visual preview.
-- **Pinned Story & Velocity Marquee**: Scroll-pinned editorial story section with word-by-word text reveal and an infinite scroll-velocity-reactive marquee.
-- **Trending Rail**: Horizontal scroll-snap destination carousel (`Lofoten`, `Dolomites`, `Merzouga`, `Raja Ampat`, `Patagonia`) with navigation buttons and heart-save toggles.
-- **Journal**: Three-card editorial story layout with scroll-triggered image wipes.
-- **Destination Finder (`Plan`)**: Searchable, filterable catalog covering curated destinations and embedded country snapshots across 8 regions, filterable by month, region, and travel style (`All`, `Adventure`, `Culture`, `Beach`, `Culinary`, `Slow travel`) with paginated loading (12 per page).
-- **Saved Journeys**: Save or remove destinations from Trending, Finder cards, or the Budget Estimator, with live navbar counter updates and toast notifications.
-- **Budget Estimator**: Interactive cost calculator estimating stays/food, experiences, and flights in indicative USD based on destination, duration (`3–21` days), travellers (`1–8`), and comfort tier (`Essential`, `Comfortable`, `Luxury`).
-- **Stats, Traveller Voices, FAQ & Newsletter**: Animated milestone counters, auto-rotating testimonial slider, accordion FAQ, and email validation for the newsletter signup.
-- **Theme & Accessibility Support**: Automatic dark mode via `prefers-color-scheme: dark` (and `[data-theme="dark"]`) plus reduced-motion handling via `prefers-reduced-motion: reduce`.
+Whether someone is planning a weekend getaway or an international vacation, our platform brings useful travel information together in one place.
 
+## 🎯 Problem Statement
+
+Planning a trip can be confusing and time-consuming. Travelers often need to visit multiple websites to find popular destinations, attraction timings, ticket prices, booking information, and estimated travel expenses.
+
+It can also be difficult to manage a travel budget while deciding which places to visit.
+
+## 💡 Our Solution
+
+We provide a centralized travel discovery and planning platform where users can:
+
+- Explore countries and cities.
+- Discover famous tourist attractions.
+- Check attraction timings and entry fees.
+- Find relevant booking information.
+- Estimate and manage their travel budget.
+- Plan their trips according to their preferences.
+
+## ✨ Key Features
+
+1. **Destination Discovery:** Explore different countries and cities.
+2. **Popular Attractions:** Find famous tourist places and landmarks.
+3. **Timings & Entry Fees:** View available information about visiting hours and ticket prices.
+4. **Booking Information:** Find booking options and relevant details.
+5. **Budget Planning:** Estimate trip expenses and manage travel budgets.
+6. **Travel Planning:** Organize destinations and plan trips conveniently.
+7. **User-Friendly Interface:** Simple and intuitive experience for travelers.
+
+## 🛠️ Technologies Used
+
+- HTML5 – Website Structure
+- CSS3 – Styling and Responsive Design
+- JavaScript – Interactivity and Functionality
+
+## 🚀 How to Run Locally
+
+1. Clone this repository.
+2. Open the project folder.
+3. Open `index.html` in your browser.
+4. Alternatively, use VS Code Live Server.
+
+## 🎯 Project Goal
+
+Our goal is to simplify travel planning by bringing destination discovery, attraction information, and budget management together in one convenient platform.
 ## Project Structure
 
 ```text
